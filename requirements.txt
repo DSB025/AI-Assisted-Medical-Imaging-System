@@ -1,0 +1,28 @@
+
+# Deep Learning
+torch==2.14.1
+torchvision==0.29.1
+
+# Backend API
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+
+# Image Processing
+opencv-python==5.1.0.95
+Pillow==13.0.0
+
+# Data Processing and Machine Learning
+numpy==2.4.6
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.17.1
+
+# Visualization
+matplotlib==3.11.2
+
+# Medical Imaging Dataset
+medmnist==3.0.2
+
+# Explainable AI
+grad-cam==1.5.7

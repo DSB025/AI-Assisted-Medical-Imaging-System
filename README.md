@@ -235,12 +235,15 @@ The current history implementation is held in frontend memory. It is not a persi
 - Git
 - NVIDIA GPU and compatible CUDA-enabled PyTorch installation (optional)
 
+
+
 ### Clone the repository
 
 ```bash
-git clone (https://github.com/DSB025/AI-Assisted-Medical-Imaging-System)
-cd AIML-MEDICAL-IMAGING
+git clone https://github.com/DSB025/AI-Assisted-Medical-Imaging-System.git
+cd AI-Assisted-Medical-Imaging-System
 ```
+
 
 ### Backend setup
 
@@ -256,11 +259,14 @@ Activate it on Windows:
 .\venv\Scripts\activate
 ```
 
-Install backend and model dependencies using the project's dependency file, if provided:
+Install the project dependencies:
 
 ```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+**Note:** For GPU acceleration, install a PyTorch build compatible with your NVIDIA GPU and CUDA environment. The listed PyTorch dependencies do not guarantee CUDA support on every machine.
 
 Ensure the trained checkpoint is available at:
 
@@ -277,6 +283,11 @@ python -m uvicorn main:app --app-dir backend --reload
 Backend URL:
 
 `http://127.0.0.1:8000`
+
+API documentation:
+
+`http://127.0.0.1:8000/docs`
+
 
 ### Frontend setup
 
