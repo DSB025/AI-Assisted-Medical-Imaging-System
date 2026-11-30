@@ -238,7 +238,7 @@ The current history implementation is held in frontend memory. It is not a persi
 ### Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/DSB025/AI-Assisted-Medical-Imaging-System)
 cd AIML-MEDICAL-IMAGING
 ```
 
